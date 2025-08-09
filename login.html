@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Sign Up</title>
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="login.html" class="active"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+            <li><a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+        <div class="forms-container">
+            <div class="signin-signup">
+
+                <form action="#" class="sign-in-form" autocomplete="off">
+                    <h2 class="title">Login</h2>
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="signInUsername" placeholder="Username" required />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="signInPassword" placeholder="Password" required />
+                    </div>
+                    <input type="submit" value="Login" class="btn solid" />
+
+                    <p class="social-text">Or Sign in with social platforms</p>
+                    <br>
+                    <div class="social-media">
+                   
+                    
+<div
+  id="g_id_onload"
+  data-client_id="YOUR_CLIENT_ID"
+  data-context="signin"
+  data-ux_mode="popup"
+  data-login_uri="http://localhost:3000/auth/callback"
+  data-auto_prompt="false">
+</div>
+
+<div class="g_id_signin" data-type="standard"></div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+
+                    </div>
+                </form>
+
+            
+                <div class="sen">
+                    <img src="sen.png" alt="Finance Illustration" />
+                </div>
+
+               
+                <form action="#" class="sign-up-form" autocomplete="off">
+                    <h2 class="title">Sign Up</h2>
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="signUpUsername" placeholder="Username" required />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="signUpEmail" placeholder="Email" required />
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="signUpPassword" placeholder="Password" required />
+                    </div>
+                      <br>
+                    <input type="submit" value="Sign Up" class="btn solid" />
+
+<div
+  id="g_id_onload"
+  data-client_id="471641552478-o3toijv74ble6h7vspj3673rlrj3cipk.apps.googleusercontent.com"
+  data-context="signin"
+  data-ux_mode="popup"
+  data-login_uri="http://localhost:3000/auth/callback"
+  data-auto_prompt="false">
+</div>
+
+<div class="g_id_signin" data-type="standard"></div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+
+       
+        <div class="panels-container">
+            <div class="panel left-panel">
+                <div class="content">
+                    <img src="logo.png" alt="App Logo" />
+                    <button class="btn transparent" id="sign-up-btn">Sign Up</button>
+                </div>
+            </div>
+            <div class="panel right-panel">
+                <div class="content">
+                    <img src="online.png" alt="Online Illustration" />
+                    <button class="btn transparent" id="sign-in-btn">Log In</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
